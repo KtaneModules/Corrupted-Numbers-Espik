@@ -25,10 +25,10 @@ MonoBehaviour:
     Module ID: CorruptedNumbers
 
 
-    Manual: <available soon>
+    Manual: https://ktane.timwi.de/HTML/Corrupted%20Numbers.html
 
 
-    Source Code: <available soon>'
+    Source Code: https://github.com/Espik/Corrupted-Numbers'
   version: v1.0
   outputFolder: build
   previewImage: {fileID: 2800000, guid: 3e2a6da9939898344836715c5c5d05e9, type: 3}

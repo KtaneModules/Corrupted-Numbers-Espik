@@ -170,7 +170,7 @@ public class CorruptedNumbers : MonoBehaviour {
 
         CalculateStageOne();
 
-        StartCoroutine(DisplayStatic(0.5f));
+        StartCoroutine(DisplayStatic(1.0f));
     }
 
     // Initializes the tables for stages 2-5
@@ -832,7 +832,7 @@ public class CorruptedNumbers : MonoBehaviour {
                 StageButtons[i].AddInteractionPunch(1.0f + 0.1f * stage);
                 Audio.PlaySoundAtTransform("brokenButtons_Correct", transform);
                 Debug.LogFormat("[Corrupted Numbers #{0}] Moving on to stage {1}...", moduleId, stage);
-                StartCoroutine(DisplayStatic(0.1f * stage));
+                StartCoroutine(DisplayStatic(0.1f * (stage - 1)));
             }
 
             else

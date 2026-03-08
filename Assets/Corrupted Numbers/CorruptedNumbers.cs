@@ -72,7 +72,7 @@ public class CorruptedNumbers : MonoBehaviour {
     public Texture2D[] StaticTextures;
 
     // Solving info
-    private readonly string[] STAGE_BUTTON_LABELS = { "2", "3", "4", "5", "✓" };
+    private readonly string[] STAGE_BUTTON_LABELS = { "2", "3", "4", "5", "✔" };
     private readonly string[] COLOR_NAMES = { "white", "red", "green", "blue", "yellow", "magenta", "cyan", "orange" };
     private readonly char[] ALPHABET = { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z' };
     private readonly char[] ARROWS = { '←', '↑', '→', '↓' };

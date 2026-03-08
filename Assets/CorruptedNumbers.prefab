@@ -1749,7 +1749,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1402239181041824}
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0.072, y: 0.0175, z: -0.0744}
+  m_LocalPosition: {x: 0.072, y: 0.01719, z: -0.0744}
   m_LocalScale: {x: 0.0025000002, y: 0.0020000008, z: 0.00010000006}
   m_Children: []
   m_Father: {fileID: 4281367147539060}
@@ -1824,7 +1824,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1144905977612022}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.41, y: 0, z: 0.35}
+  m_LocalPosition: {x: -0.41, y: -0.525, z: 0.35}
   m_LocalScale: {x: 0.5, y: 1, z: 0.5}
   m_Children: []
   m_Father: {fileID: 4950344214443470}
@@ -2424,7 +2424,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1538209400871410}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.4, y: 0, z: -0.41}
+  m_LocalPosition: {x: -0.4, y: -0.525, z: -0.41}
   m_LocalScale: {x: 0.5, y: 0.9999999, z: 0.5}
   m_Children: []
   m_Father: {fileID: 4950344214443470}
@@ -2460,7 +2460,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1983844544174968}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.38, y: 0, z: 0.35}
+  m_LocalPosition: {x: 0.38, y: -0.525, z: 0.35}
   m_LocalScale: {x: 0.5, y: 0.9999999, z: 0.5}
   m_Children: []
   m_Father: {fileID: 4950344214443470}
@@ -2540,7 +2540,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1117710463568216}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.07189019, y: 0.016669942, z: -0.073853746}
+  m_LocalPosition: {x: 0.07189019, y: 0.0165, z: -0.073853746}
   m_LocalScale: {x: 0.025, y: 0.00001, z: 0.025}
   m_Children:
   - {fileID: 4545161726190768}
@@ -2778,7 +2778,7 @@ Transform:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1558973126607014}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.38, y: 0, z: -0.4}
+  m_LocalPosition: {x: 0.38, y: -0.525, z: -0.4}
   m_LocalScale: {x: 0.5, y: 0.9999999, z: 0.5}
   m_Children: []
   m_Father: {fileID: 4950344214443470}
